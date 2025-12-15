@@ -1,0 +1,14 @@
+CREATE DATABASE LetrixDb;
+GO
+
+USE LetrixDb;
+GO
+
+CREATE TABLE Palavras (
+    Id INT IDENTITY PRIMARY KEY,
+    Texto NVARCHAR(50) NOT NULL,
+    Nivel INT NOT NULL
+);
+
+INSERT INTO Palavras (Texto, Nivel)
+VALUES ('CASA', 1), ('BOLA', 1);
